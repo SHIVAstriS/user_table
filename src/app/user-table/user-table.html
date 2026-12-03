@@ -1,0 +1,40 @@
+<p>user-table works!</p>
+<div class="container">
+
+    <h2>User Details</h2>
+      <input
+    type="text"
+    placeholder="Search user by name..."
+    [(ngModel)]="searchText"
+    class="search-box"
+  />
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                
+                <th>Email</th>
+                <th>Phone</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr *ngFor="let user of filteredUsers">
+
+                <td>{{ user.id }}</td>
+                <td>{{ user.name }}</td>
+             
+                <td>{{ user.email }}</td>
+                <td>{{ user.phone }}</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>

@@ -1,0 +1,49 @@
+.container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #1e293b;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+  background-color: #e2e8f0;
+}
+.search-box {
+  width: 300px;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #1e293b;
+}
